@@ -2,7 +2,7 @@ Welcome to the R_Roundtable wiki!
 
 This is the wiki for our recently formed R-Roundtable.  
 to do:  
-* google link  
+[Topics R-Roundtable](https://docs.google.com/spreadsheets/d/1C5zeUq51ofh1HQOmsCf55-WVpcEQg69e-iwi7lV_aW8/edit#gid=0)
 * Tabelle fuer Termine  
 * Beschreibung vom Roundtable  
 * Tutorienlinks  
