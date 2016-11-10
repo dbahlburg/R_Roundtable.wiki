@@ -1,6 +1,6 @@
 Welcome to the R_Roundtable wiki!
 
-This is the wiki for our recently formed R-Roundtable.
+This is the wiki for our recently formed R-Roundtable.  
 to do:
 google link
 Tabelle fuer Termine
