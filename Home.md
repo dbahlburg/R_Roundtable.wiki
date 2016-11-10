@@ -1,8 +1,8 @@
 Welcome to the R_Roundtable wiki!
 
 This is the wiki for our recently formed R-Roundtable.  
-to do:
-google link
+to do:  
+google link\\
 Tabelle fuer Termine
 Beschreibung vom Roundtable
 Tutorienlinks
