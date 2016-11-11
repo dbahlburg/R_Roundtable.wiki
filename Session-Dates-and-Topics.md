@@ -4,7 +4,7 @@
 | 06.12.16      | Rmarkdown                         | Doro                      |                     |
 | 20.12.16      | ggplot                            | Dominik                   |                     |
 | xx.xx.xx      | dplyr package                     | Doro                      |                     |
-| xx.xx.xx      | loops                             | (Dominik)                 |                     |
+| xx.xx.xx      | loops                             |                           |                     |
 | xx.xx.xx      | writing your own function in R    |                           |                     |
 | xx.xx.xx      | apply-functions                   |                           |                     |
 | xx.xx.xx      | statistical methods               | Doro                      |                     |
