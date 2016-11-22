@@ -1,8 +1,8 @@
 | Date          | Topic                             | Presentation by           | required R packages |
 | ------------- |:---------------------------------:| -------------------------:|:-------------------:|      
-| 22.11.16      | GitHub account setup              | Dominik, Doro             |                     |
-| 06.12.16      | Rmarkdown                         | Doro                      |                     |
-| 20.12.16      | ggplot                            | Dominik                   |                     |
+| 29.11.16      | GitHub account setup              | Dominik, Doro             |                     |
+| 13.12.16      | Rmarkdown                         | Doro                      |                     |
+| xx.xx.xx      | ggplot                            | Dominik                   |                     |
 | xx.xx.xx      | dplyr package                     | Doro                      |                     |
 | xx.xx.xx      | loops                             |                           |                     |
 | xx.xx.xx      | writing your own function in R    |                           |                     |
