@@ -1,7 +1,5 @@
 Welcome to the R-Roundtable wiki!
 
-**Please note that the first session had to be shifted to Nov 29th!!**
-
 The R-Roundtable is a biweekly meeting, where people working with R can exchange knowledge on R packages, efficient workflow, data visualization, data handling, data analysis, etc. The idea is that the meetings start with a presentation of an R related topic, possibly providing R code so that people can follow along and ask questions. Anyone who feels like they recently found a useful package or function or anything else that might be of interest for other R users can volunteer and take one of the open time slots.
 The code will be made available via the GitHub page for everyone to download.
 
