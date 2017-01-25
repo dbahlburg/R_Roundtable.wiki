@@ -4,8 +4,9 @@
 | 13.12.16      | Rmarkdown                         | Doro                      |   rmarkdown, knitr, yaml, and the freeware TeXmaker if you want to create pdf output files |
 | 10.01.17      | ggplot                            | Dominik                   |     ggplot2         |
 | 24.01.17      | dplyr package                     | Doro                      |plyr, dplyr, ..      |
-| xx.xx.xx      | loops                             |                           |                     |
+| 07.02.17    | repeated measures ANOVA           | Laura Verbeek             |                     |
+| 21.02.17      | apply-functions versus loops      |       Doro                    |                     |
 | xx.xx.xx      | writing your own function in R    |                           |                     |
-| xx.xx.xx      | apply-functions                   |                           |                     |
 | xx.xx.xx      | statistical methods               | Doro                      |                     |
+| xx.xx.xx      | broom package                     | Dominik                   | broom               |  
 | April         | vegan package                     | Aleksandra Lewandowska    |    vegan            |
