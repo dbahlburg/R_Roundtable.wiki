@@ -5,7 +5,7 @@
 | 10.01.17      | ggplot                            | Dominik                   |     ggplot2         |
 | 24.01.17      | dplyr package                     | Doro                      |plyr, dplyr, ..      |
 | 07.02.17    | repeated measures ANOVA           | Laura Verbeek             |                     |
-| 21.02.17      | apply-functions versus loops, broom      |       Doro, Dominik                    |                     |
+| 21.02.17      | apply-functions versus loops, broom      |       Doro, Dominik                    |      broom               |
 | xx.xx.xx      | writing your own function in R    |                           |                     |
 | xx.xx.xx      | statistical methods               | Doro                      |                     |
 | xx.xx.xx      | multivariate statistics                     | Dominik                                 |  
