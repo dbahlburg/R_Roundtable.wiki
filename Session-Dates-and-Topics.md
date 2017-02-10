@@ -5,8 +5,8 @@
 | 10.01.17      | ggplot                            | Dominik                   |     ggplot2         |
 | 24.01.17      | dplyr package                     | Doro                      |plyr, dplyr, ..      |
 | 07.02.17    | repeated measures ANOVA           | Laura Verbeek             |                     |
-| 21.02.17      | apply-functions versus loops      |       Doro                    |                     |
+| 21.02.17      | apply-functions versus loops, broom      |       Doro, Dominik                    |                     |
 | xx.xx.xx      | writing your own function in R    |                           |                     |
 | xx.xx.xx      | statistical methods               | Doro                      |                     |
-| xx.xx.xx      | broom package                     | Dominik                   | broom               |  
+| xx.xx.xx      | multivariate statistics                     | Dominik                                 |  
 | April         | vegan package                     | Aleksandra Lewandowska    |    vegan            |
