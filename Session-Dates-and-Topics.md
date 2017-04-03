@@ -7,6 +7,6 @@
 | 07.02.17    | repeated measures ANOVA           | Laura Verbeek             |                     |
 | 21.02.17      | apply-functions versus loops, broom  | Doro, Dominik          |      broom        |         
 | 07.03.17      | multivariate statistics part I    |    Helena Osterholz       |    vegan, ..      |
-| 21.03.17      | multivariate statistics part II    | Dominik                  |                   |
+| 03.04.17      | distance measures and PCA    | Leon, Dominik                  |    vegan            |
 | April         | vegan package                     | Aleksandra Lewandowska    |    vegan            |
 | xx.xx.xx      | statistical methods               | Doro                      |                     | 
