@@ -8,5 +8,6 @@
 | 21.02.17      | apply-functions versus loops, broom  | Doro, Dominik          |      broom        |         
 | 07.03.17      | multivariate statistics part I    |    Helena Osterholz       |    vegan, ..      |
 | 03.04.17      | distance measures and PCA    | Leon, Dominik                  |    vegan            |
+| April/May(?)      | shiny plots    |                   |    shiny            |
 | April         | vegan package                     | Aleksandra Lewandowska    |    vegan            |
 | xx.xx.xx      | statistical methods               | Doro                      |                     | 
